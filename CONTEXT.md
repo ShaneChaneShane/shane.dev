@@ -4,7 +4,7 @@ Names for the concepts this codebase is built around. Use these terms in code, d
 
 ## Marketing site
 
-The Astro pages under `src/pages/` (landing, services, contact, blog, products, insights) plus their French twins under `src/pages/fr/`. Distinct from the **Docs**, which are Starlight pages under `src/content/docs/` with their own locale handling.
+The Astro pages under `src/pages/` (landing, contact, blog, products, insights) plus their French twins under `src/pages/fr/`. Distinct from the **Docs**, which are Starlight pages under `src/content/docs/` with their own locale handling.
 
 ## Marketing Locale
 
@@ -28,7 +28,7 @@ Everything a page's `<head>` needs (title, description, Open Graph, canonical, h
 
 ## Demo Form
 
-A placeholder form in the template (contact, newsletter, sign-in/up/recover) that is not wired to a backend. `DemoForm.astro` owns the behaviour: it intercepts submit, validates, shows a locale-specific success message and resets.
+A placeholder form in the template (contact, newsletter) that is not wired to a backend. `DemoForm.astro` owns the behaviour: it intercepts submit, validates, shows a locale-specific success message and resets.
 
 ## Icon
 

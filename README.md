@@ -7,7 +7,7 @@ ScrewFast is an open-source website template built with [Astro](https://astro.bu
 Live demo: [screwfast.uk](https://screwfast.uk)
 
 - **Four site types in one.** Landing page, blog, product catalog, and [Starlight](https://starlight.astro.build/) docs, all sharing one layout, navbar, and footer.
-- **Ready-made components.** Page sections (hero, features, pricing, testimonials, FAQ, mega menu) and UI pieces (cards, forms, modals, buttons, icons).
+- **Ready-made components.** Page sections (hero, features, pricing, testimonials, FAQ) and UI pieces (cards, forms, buttons, icons).
 - **Multilingual out of the box.** English and French marketing pages; docs in 7 languages (en, de, es, fa, fr, ja, zh-CN) with RTL support. Only need one language? Use the [`monolingual-site`](https://github.com/mearashadowfax/ScrewFast/tree/monolingual-site) branch.
 - **SEO handled.** Centralized title/description/Open Graph config, JSON-LD structured data, generated sitemap and `robots.txt`.
 - **Production-hardened.** Content Security Policy and other security headers via `vercel.json`, post-build HTML minification, and a CI pipeline that type-checks, builds, and smoke-tests every push.
@@ -146,15 +146,13 @@ nav: {
 },
 ```
 
-Two navbars are included in `src/components/sections/navbar&footer/`: `Navbar.astro` (standard) and `NavbarMegaMenu.astro` (mega menu on the Services link, links in `src/data_files/mega_link.ts`). Swap them in [`src/layouts/MainLayout.astro`](src/layouts/MainLayout.astro).
-
-![ScrewFast mega menu](https://github.com/user-attachments/assets/690482af-f1a4-4ebf-be58-eca0b5862973)
+The navbar lives in `src/components/sections/navbar&footer/Navbar.astro` and is used by [`src/layouts/MainLayout.astro`](src/layouts/MainLayout.astro).
 
 ### Pages and sections
 
 Each route has one view in `src/views/` (for example [`HomeView.astro`](src/views/HomeView.astro)) that composes sections from `src/components/sections/` and passes content as props. The files in `src/pages/` and `src/pages/fr/` are one-line shells that render the view for their locale, so a page is edited once for every language.
 
-Views read their text from the copy tables in [`src/copy/`](src/copy/) (`home`, `services`, `contact`, …); edit those to change what a page says. Reusable data such as FAQs, features, and pricing tiers lives as JSON in `src/data_files/` and is exposed through the same tables as `data`.
+Views read their text from the copy tables in [`src/copy/`](src/copy/) (`home`, `contact`, …); edit those to change what a page says. Reusable data such as FAQs, features, and pricing tiers lives as JSON in `src/data_files/` and is exposed through the same tables as `data`.
 
 ### Blog, products, and insights
 
@@ -227,13 +225,13 @@ src/
 │   ├── blog/  products/  insights/   # en/ and fr/ subfolders
 │   └── docs/                          # Starlight docs + translated locales
 ├── copy/                   # en.ts / fr.ts: every UI and page string, typed
-├── data_files/             # constants.ts (SITE/OG), navigation.ts, mega_link.ts, faqs/features/pricing JSON
+├── data_files/             # constants.ts (SITE/OG), navigation.ts, faqs/features/pricing JSON
 ├── images/                 # Imported and optimized by Astro
 ├── layouts/
 │   └── MainLayout.astro    # Navbar + slot + footer, Meta, Lenis, Preline
 ├── middleware.ts           # Sets Astro.locals.locale / .copy per request
 ├── pages/                  # File-based routes; fr/ mirrors them, each a one-line shell
-│   ├── index.astro  blog/  products/  insights/  contact.astro  services.astro
+│   ├── index.astro  blog/  products/  insights/  contact.astro
 │   ├── 404.astro           # also built at fr/404/
 │   └── robots.txt.ts  manifest.json.ts  favicon.ico.ts
 ├── views/                  # One view per route; the locale is a prop
@@ -292,7 +290,7 @@ A page tells `MainLayout` what it is (`title`, `description`, `section`, `kind`)
 
 ### Forms
 
-The contact, newsletter and sign-in/up/recover forms are placeholders wrapped in [`DemoForm.astro`](src/components/ui/forms/DemoForm.astro), which intercepts submit, validates, shows a per-locale success message and resets. To wire a real backend, replace the `<DemoForm>` wrapper with a `<form action=…>` (or your provider's snippet) and drop the `successMessage`; the inputs inside are plain HTML fields.
+The contact and newsletter forms are placeholders wrapped in [`DemoForm.astro`](src/components/ui/forms/DemoForm.astro), which intercepts submit, validates, shows a per-locale success message and resets. To wire a real backend, replace the `<DemoForm>` wrapper with a `<form action=…>` (or your provider's snippet) and drop the `successMessage`; the inputs inside are plain HTML fields.
 
 ### robots.txt and sitemap
 
