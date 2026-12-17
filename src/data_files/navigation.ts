@@ -4,12 +4,11 @@
  * (`copy.nav.labels`, `copy.nav.footer.sections`), so translators never touch
  * a path and code never keys on a translated label.
  */
-export type NavLinkId = 'home' | 'products' | 'services' | 'blog' | 'contact';
+export type NavLinkId = 'home' | 'products' | 'blog' | 'contact';
 
 export const navLinks: { id: NavLinkId; path: string }[] = [
   { id: 'home', path: '/' },
   { id: 'products', path: '/products' },
-  { id: 'services', path: '/services' },
   { id: 'blog', path: '/blog' },
   { id: 'contact', path: '/contact' },
 ];
@@ -18,7 +17,6 @@ export type FooterSectionId = 'ecosystem' | 'company';
 export type FooterLinkId =
   | 'documentation'
   | 'tools'
-  | 'services'
   | 'about'
   | 'blog'
   | 'careers'
@@ -33,7 +31,6 @@ export const footerSections: {
     links: [
       { id: 'documentation', path: '/welcome-to-docs/' },
       { id: 'tools', path: '/products' },
-      { id: 'services', path: '/services' },
     ],
   },
   {

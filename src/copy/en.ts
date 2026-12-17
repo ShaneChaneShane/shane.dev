@@ -37,7 +37,6 @@ export const en = {
     labels: {
       home: 'Home',
       products: 'Products',
-      services: 'Services',
       blog: 'Blog',
       contact: 'Contact',
     },
@@ -50,7 +49,6 @@ export const en = {
       links: {
         documentation: 'Documentation',
         tools: 'Tools & Equipment',
-        services: 'Construction Services',
         about: 'About us',
         blog: 'Blog',
         careers: 'Careers',
@@ -63,46 +61,6 @@ export const en = {
       craftedBy: 'Crafted by',
       newsletterDemoMessage:
         'Thanks! (Demo only — wire an email service to collect real subscribers.)',
-    },
-    /** Text for the optional mega menu (`@data/mega_link`). */
-    megaMenu: {
-      services: {
-        guides: {
-          title: 'Explore Advice and Explanations',
-          description:
-            "Dive deep into helpful guides and explanations for all of ScrewFast's features",
-        },
-        integrations: {
-          title: 'Discover Integrations',
-          description:
-            'Supercharge Your Workflow. Seamless integrations with all your favorite tools',
-        },
-        experts: {
-          title: 'Expert Services',
-          description: "Go beyond tools with ScrewFast's expert services",
-        },
-        tools: {
-          title: 'Cutting-Edge Tools',
-          description:
-            "Build Smarter, Faster. Experience next-level efficiency with ScrewFast's cutting-edge construction tools",
-        },
-        plans: {
-          title: 'Simple Plans',
-          description:
-            "Boost your efficiency with ScrewFast's straightforward, value-driven plans",
-        },
-        community: {
-          title: 'Community Forum',
-          description: 'Learn, share, and connect with other ScrewFast users',
-        },
-      },
-      successStories: 'Success Stories',
-      successStory: {
-        description:
-          'See how ScrewFast has empowered businesses of all sizes to achieve outstanding results.',
-        imageAlt: 'Portrait of a smiling person',
-      },
-      learnMore: 'Learn more',
     },
   },
 
@@ -244,77 +202,6 @@ export const en = {
       subTitle:
         'ScrewFast is an open-source template, meticulously crafted with Astro, Tailwind CSS, and Preline UI frameworks.',
       btn: 'Continue with Github',
-    },
-  },
-
-  services: {
-    title: 'Services',
-    metaDescription:
-      'Uniting expertise with your vision, ScrewFast provides exceptional service and comprehensive solutions in the hardware and construction industry, from consultation to project completion.',
-    ogTitle: 'Expert Consultation Services | ScrewFast',
-    intro: {
-      title: 'Uniting Expertise with Your Vision',
-      subTitle:
-        'At ScrewFast, we take pride in providing comprehensive solutions and exceptional service in the hardware and construction industry. Our experienced team is dedicated to supporting your project from inception to completion with a range of specialized services.',
-      cta: 'Schedule a Consultation',
-    },
-    articles: {
-      guidance: {
-        title: 'Delivering Expert Guidance',
-        subTitle:
-          'Embarking on a construction project can be overwhelming. With our professional consultation services, we guide you through every stage, ensuring you make informed decisions. Whether you are a DIY enthusiast or a skilled contractor, our experts are on hand to offer tailored advice on product selection, project scope, and compliance with local regulations.',
-        imageAlts: [
-          'Blueprints and digital tablet with construction plans.',
-          'Person working in the office',
-        ],
-      },
-      craftsmanship: {
-        title: 'Transforming Designs into Reality',
-        subTitle:
-          'Our skilled craftsmen bring precision and excellence to every construction project. From minor installations to substantial structural work, ScrewFast offers reliable construction services to turn your plans into tangible outcomes. We ensure the highest standards of safety and workmanship, utilizing top-quality tools and materials from our extensive inventory.',
-        imageAlts: ['Construction site before and after'],
-        cta: 'Learn More',
-      },
-      oversight: {
-        title: 'Navigating Projects with Professional Oversight',
-        subTitle:
-          'Effective project management is at the heart of any successful build. ScrewFast provides thorough planning and robust management services that keep your project on time and within budget. Let us handle the complexities of workflow coordination, resource allocation, and stakeholder communication while you focus on your vision.',
-        imageAlts: [
-          'Construction workers orchestrating a project',
-          'Aerial view of managed construction',
-        ],
-      },
-      maintenance: {
-        title: 'Ensuring Long-lasting Performance',
-        subTitle:
-          "Our commitment to your project doesn't end at completion. ScrewFast offers ongoing maintenance and support services to ensure your construction's longevity and performance. From regular check-ups to emergency assistance, our responsive team is there to provide seamless support.",
-        imageAlts: [
-          'Man in orange and black vest wearing white helmet holding yellow and black power tool',
-        ],
-      },
-      bespoke: {
-        title: 'Crafting Bespoke Strategies for Unique Challenges',
-        subTitle:
-          'For our larger enterprise clients, ScrewFast offers custom solutions designed to meet specific industry challenges. By understanding your unique needs, we engineer tailored strategies aimed at optimizing your operations, enhancing efficiency, and driving your business forward.',
-        imageAlts: [
-          'In progress building structure',
-          'Brown and gray building under construction',
-        ],
-        cta: 'Read more',
-      },
-    },
-    stats: {
-      title: 'By the Numbers',
-      subTitle:
-        'Our commitment to quality and reliability is evident in every project we undertake. At ScrewFast, we are dedicated to delivering industry-leading services that ensure your construction projects are built to last.',
-      mainStatTitle: '96%',
-      mainStatSubTitle:
-        'of our clients rate their experience with ScrewFast as exceptional',
-      stats: [
-        { stat: '99.8%', description: 'project completion rate' },
-        { stat: '5,000+', description: 'successful installations' },
-        { stat: '85%', description: 'client growth year-over-year' },
-      ],
     },
   },
 

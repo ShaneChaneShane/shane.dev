@@ -9,7 +9,6 @@ const MARKETING_ROUTES = [
   '/',
   '/products/',
   '/products/item-a765/',
-  '/services/',
   '/blog/',
   '/blog/post-1/',
   '/insights/insight-1/',
