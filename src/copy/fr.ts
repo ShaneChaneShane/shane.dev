@@ -99,48 +99,11 @@ export const fr: Copy = {
 
   forms: {
     email: 'E-mail',
-    emailAddress: 'Adresse e-mail',
     emailPlaceholder: 'Entrez votre email',
-    emailInvalid:
-      'Veuillez indiquer une adresse e-mail valide pour que nous puissions vous répondre',
     subscribe: "S'abonner",
     phone: 'Numéro de téléphone',
-    password: 'Mot de passe',
-    confirmPassword: 'Confirmer le mot de passe',
-    forgotPassword: 'Mot de passe oublié ?',
-    passwordHint: '8 caractères minimum',
-    passwordMismatch: 'Les mots de passe ne correspondent pas',
-    rememberMe: 'Me rappeler',
-    acceptTerms: "J'accepte les ",
-    termsAndConditions: 'Conditions générales',
-    or: 'Ou',
     demoFallbackMessage:
       "Démo uniquement — ce formulaire n'est pas connecté à un backend.",
-  },
-
-  auth: {
-    logIn: 'Se connecter',
-    signIn: 'Se connecter',
-    signUp: "S'inscrire",
-    signInWithGoogle: 'Se connecter avec Google',
-    signUpWithGoogle: "S'inscrire avec Google",
-    noAccountYet: "Vous n'avez pas encore de compte ?",
-    signUpHere: 'Inscrivez-vous ici',
-    alreadyHaveAccount: 'Vous avez déjà un compte ?',
-    signInHere: 'Connectez-vous ici',
-    forgotPasswordTitle: 'Mot de passe oublié ?',
-    rememberYourPassword: 'Vous vous souvenez de votre mot de passe ?',
-    resetPassword: 'Réinitialiser le mot de passe',
-    credentialsDemoNotice:
-      "Démo uniquement – connectez un vrai fournisseur d'authentification avant de collecter des identifiants.",
-    recoveryDemoNotice:
-      "Démo uniquement – la récupération de mot de passe n'est pas connectée à un backend.",
-    signInDemoMessage:
-      "Démo uniquement – la connexion n'est pas connectée à un backend.",
-    registerDemoMessage:
-      "Démo uniquement – l'inscription n'est pas connectée à un backend.",
-    recoverDemoMessage:
-      "Démo uniquement – la récupération de mot de passe n'est pas connectée à un backend.",
   },
 
   share: {

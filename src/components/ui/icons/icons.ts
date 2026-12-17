@@ -534,24 +534,6 @@ export const Icons = {
     strokeLinejoin: 'round',
     stroke: 'currentColor',
   },
-  user: {
-    paths: [
-      {
-        d: 'M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2',
-      },
-      {
-        d: 'M12 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8Z',
-      },
-    ],
-    width: 24,
-    height: 24,
-    viewBox: '0 0 24 24',
-    fill: 'none',
-    strokeWidth: '2',
-    strokeLinecap: 'round',
-    strokeLinejoin: 'round',
-    stroke: 'currentColor',
-  },
   thumbsUp: {
     paths: [
       {

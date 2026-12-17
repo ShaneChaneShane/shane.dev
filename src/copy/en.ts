@@ -108,46 +108,10 @@ export const en = {
 
   forms: {
     email: 'Email',
-    emailAddress: 'Email address',
     emailPlaceholder: 'Enter your email',
-    emailInvalid:
-      'Please include a valid email address so we can get back to you',
     subscribe: 'Subscribe',
     phone: 'Phone Number',
-    password: 'Password',
-    confirmPassword: 'Confirm Password',
-    forgotPassword: 'Forgot password?',
-    passwordHint: '8+ characters required',
-    passwordMismatch: 'Password does not match the password',
-    rememberMe: 'Remember me',
-    acceptTerms: 'I accept the ',
-    termsAndConditions: 'Terms and Conditions',
-    or: 'Or',
     demoFallbackMessage: 'Demo only — this form is not connected to a backend.',
-  },
-
-  auth: {
-    logIn: 'Log in',
-    signIn: 'Sign in',
-    signUp: 'Sign up',
-    signInWithGoogle: 'Sign in with Google',
-    signUpWithGoogle: 'Sign up with Google',
-    noAccountYet: "Don't have an account yet?",
-    signUpHere: 'Sign up here',
-    alreadyHaveAccount: 'Already have an account?',
-    signInHere: 'Sign in here',
-    forgotPasswordTitle: 'Forgot password?',
-    rememberYourPassword: 'Remember your password?',
-    resetPassword: 'Reset password',
-    credentialsDemoNotice:
-      'Demo only – connect a real auth provider before collecting credentials.',
-    recoveryDemoNotice:
-      'Demo only – password recovery is not connected to a backend.',
-    signInDemoMessage: 'Demo only – sign-in is not connected to a backend.',
-    registerDemoMessage:
-      'Demo only – registration is not connected to a backend.',
-    recoverDemoMessage:
-      'Demo only – password recovery is not connected to a backend.',
   },
 
   share: {
