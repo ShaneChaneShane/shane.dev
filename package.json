@@ -17,6 +17,8 @@
     "@astrojs/check": "^0.9.12",
     "@astrojs/mdx": "^8.1.6",
     "@astrojs/sitemap": "^3.7.6",
+    "@fontsource-variable/anuphan": "5.3.1",
+    "@fontsource-variable/noto-sans-thai-looped": "5.3.1",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
     "clipboard": "^2.0.11",

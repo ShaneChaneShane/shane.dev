@@ -1,5 +1,6 @@
 @import 'tailwindcss';
-
+@import '@fontsource-variable/noto-sans-thai-looped';
+@import '@fontsource-variable/anuphan';
 /* Preline UI */
 @source '../../../node_modules/preline/dist/*.js';
 @import '../../../node_modules/preline/variants.css';
@@ -11,6 +12,8 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
+  --font-sans: 'Noto Sans Thai Looped Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Anuphan Variable', var(--font-sans);
   /* https://tailwindcss.com/docs/colors#customizing-your-colors */
   --color-*: initial;
   --color-transparent: transparent;
