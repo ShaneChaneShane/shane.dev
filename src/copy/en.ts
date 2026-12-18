@@ -47,7 +47,6 @@ export const en = {
         company: 'Company',
       },
       links: {
-        documentation: 'Documentation',
         tools: 'Tools & Equipment',
         about: 'About us',
         blog: 'Blog',
@@ -118,7 +117,7 @@ export const en = {
     banner: 'Explore ScrewFast on GitHub',
     hero: {
       title:
-        'Equip Your Projects with <span class="text-yellow-500 dark:text-yellow-400">ScrewFast</span>',
+        'Equip  สวัสดีค่สส เทส Your Projects with <span class="text-yellow-500 dark:text-yellow-400">ScrewFast</span>',
       subTitle:
         'Top-quality hardware tools and expert construction services for every project need.',
       primaryBtn: 'Start Exploring',

@@ -37,7 +37,6 @@ export const fr: Copy = {
         company: 'Société',
       },
       links: {
-        documentation: 'Documentation',
         tools: 'Outils et Équipements',
         about: 'À propos de nous',
         blog: 'Blog',

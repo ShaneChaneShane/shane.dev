@@ -1,8 +1,9 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, isAbsolute, relative, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const DIST = resolve(new URL('../dist/', import.meta.url).pathname);
+const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 // Marketing routes exist once per locale (src/pages/ vs src/pages/fr/).
 const LOCALE_PREFIXES = ['', '/fr'];
 const MARKETING_ROUTES = [

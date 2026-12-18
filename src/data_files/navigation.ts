@@ -14,13 +14,7 @@ export const navLinks: { id: NavLinkId; path: string }[] = [
 ];
 
 export type FooterSectionId = 'ecosystem' | 'company';
-export type FooterLinkId =
-  | 'documentation'
-  | 'tools'
-  | 'about'
-  | 'blog'
-  | 'careers'
-  | 'customers';
+export type FooterLinkId = 'tools' | 'about' | 'blog' | 'careers' | 'customers';
 
 export const footerSections: {
   id: FooterSectionId;
@@ -28,10 +22,7 @@ export const footerSections: {
 }[] = [
   {
     id: 'ecosystem',
-    links: [
-      { id: 'documentation', path: '/welcome-to-docs/' },
-      { id: 'tools', path: '/products' },
-    ],
+    links: [{ id: 'tools', path: '/products' }],
   },
   {
     id: 'company',

@@ -7,9 +7,6 @@
  * in another locale. Nothing else in the codebase should parse `/fr` out of
  * a pathname or hard-code a locale prefix.
  *
- * Docs (Starlight) have their own locale handling; this module is not used
- * there.
- *
  * Every function here is pure so it can be unit-tested without Astro.
  */
 
@@ -86,9 +83,8 @@ export function splitLocale(pathname: string): {
 }
 
 /**
- * Resolve the locale of the current request. The pathname is authoritative
- * for marketing pages; `Astro.currentLocale` (driven by Starlight's i18n
- * config) is only a fallback.
+ * Resolve the locale of the current request. The pathname is authoritative;
+ * `Astro.currentLocale` is only a fallback.
  */
 export function resolveLocale(
   pathname: string,
