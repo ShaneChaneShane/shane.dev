@@ -2,13 +2,13 @@
 
 ![ScrewFast landing page](https://github.com/mearashadowfax/ScrewFast/assets/125820963/cdf299bd-414a-4a2d-baf0-d188bb4709c7)
 
-ScrewFast is an open-source website template built with [Astro](https://astro.build/), [Tailwind CSS](https://tailwindcss.com/), and [Preline UI](https://preline.co/). You get a landing page, blog, product pages, and a full documentation site in one repo, so you can launch a complete web presence by editing content and props instead of building pages from scratch. Unlike single-purpose landing or blog themes, it ships with SEO metadata, i18n, security headers, and CI already wired up.
+ScrewFast is an open-source website template built with [Astro](https://astro.build/), [Tailwind CSS](https://tailwindcss.com/), and [Preline UI](https://preline.co/). You get a landing page, blog, and product pages in one repo, so you can launch a complete web presence by editing content and props instead of building pages from scratch. Unlike single-purpose landing or blog themes, it ships with SEO metadata, i18n, security headers, and CI already wired up.
 
 Live demo: [screwfast.uk](https://screwfast.uk)
 
-- **Four site types in one.** Landing page, blog, product catalog, and [Starlight](https://starlight.astro.build/) docs, all sharing one layout, navbar, and footer.
+- **Three site types in one.** Landing page, blog, and product catalog, all sharing one layout, navbar, and footer.
 - **Ready-made components.** Page sections (hero, features, pricing, testimonials, FAQ) and UI pieces (cards, forms, buttons, icons).
-- **Multilingual out of the box.** English and French marketing pages; docs in 7 languages (en, de, es, fa, fr, ja, zh-CN) with RTL support. Only need one language? Use the [`monolingual-site`](https://github.com/mearashadowfax/ScrewFast/tree/monolingual-site) branch.
+- **Multilingual out of the box.** English and French marketing pages. Only need one language? Use the [`monolingual-site`](https://github.com/mearashadowfax/ScrewFast/tree/monolingual-site) branch.
 - **SEO handled.** Centralized title/description/Open Graph config, JSON-LD structured data, generated sitemap and `robots.txt`.
 - **Production-hardened.** Content Security Policy and other security headers via `vercel.json`, post-build HTML minification, and a CI pipeline that type-checks, builds, and smoke-tests every push.
 - **Current stack.** Astro 7, Tailwind CSS 4, Preline 5, TypeScript 6. Dependabot keeps it that way.
@@ -44,7 +44,6 @@ import HeroSection from '@components/sections/landing/HeroSection.astro';
   - [Navigation and footer](#navigation-and-footer)
   - [Pages and sections](#pages-and-sections)
   - [Blog, products, and insights](#blog-products-and-insights)
-  - [Documentation (Starlight)](#documentation-starlight)
   - [Languages](#languages)
   - [Icons](#icons)
 - [Deployment](#deployment)
@@ -175,16 +174,9 @@ Post body here.
 
 Blog posts get social share buttons, a `localStorage` bookmark button, and a feedback widget (UI only, no back end). Insight pages get a table of contents with a scroll-progress indicator.
 
-### Documentation (Starlight)
-
-Docs live in `src/content/docs/` and are served by [Starlight](https://starlight.astro.build/) at `/welcome-to-docs/`. Sidebar, locales, and custom components are configured in the `starlight()` block of [`astro.config.mjs`](astro.config.mjs). Starlight brings search, dark mode, code highlighting, and responsive navigation.
-
-> [!IMPORTANT]
-> If the docs sidebar won't scroll, remove the Lenis `<script>` from `src/components/ui/starlight/Head.astro`.
-
 ### Languages
 
-Marketing pages are file-based: `src/pages/` for English, `src/pages/fr/` for French, each rendering a shared view from `src/views/`. A `LanguagePicker` component switches between them. Everything locale-related lives in [`src/utils/locale.ts`](src/utils/locale.ts) (the locale list, `resolveLocale()`, `localePath()`, `alternatePaths()`); a middleware resolves the locale once per request and exposes it as `Astro.locals.locale`, with the matching copy table as `Astro.locals.copy`. UI strings live in [`src/copy/en.ts`](src/copy/en.ts) and [`src/copy/fr.ts`](src/copy/fr.ts); the French table is typed against the English one, so a missing translation fails `astro check`. Docs locales are configured in Starlight; guides and the welcome page are translated, other docs sections fall back to English.
+Marketing pages are file-based: `src/pages/` for English, `src/pages/fr/` for French, each rendering a shared view from `src/views/`. A `LanguagePicker` component switches between them. Everything locale-related lives in [`src/utils/locale.ts`](src/utils/locale.ts) (the locale list, `resolveLocale()`, `localePath()`, `alternatePaths()`); a middleware resolves the locale once per request and exposes it as `Astro.locals.locale`, with the matching copy table as `Astro.locals.copy`. UI strings live in [`src/copy/en.ts`](src/copy/en.ts) and [`src/copy/fr.ts`](src/copy/fr.ts); the French table is typed against the English one, so a missing translation fails `astro check`.
 
 A static build can only have one `404.html` (English). A French 404 is also built at `/fr/404/`; the `rewrites` entry in [`vercel.json`](vercel.json) sends missing `/fr/…` paths to it (Vercel serves rewrites with a 200 status). On Netlify use a `_redirects` line instead: `/fr/* /fr/404/index.html 404`.
 
@@ -215,15 +207,14 @@ Entries hold geometry only; size and colour come from the `class` you pass (ever
 src/
 ├── assets/
 │   ├── scripts/            # Lenis smooth scroll, demo form behaviour
-│   └── styles/             # global.css, lenis.css, Starlight overrides
+│   └── styles/             # global.css, lenis.css
 ├── components/
 │   ├── Meta.astro          # Renders the <head> from utils/metadata.ts
 │   ├── ThemeIcon.astro     # Light/dark toggle
 │   ├── sections/           # Page sections: landing, features, pricing, navbar&footer, ...
 │   └── ui/                 # Buttons, cards, forms, icons, banners, ...
 ├── content/
-│   ├── blog/  products/  insights/   # en/ and fr/ subfolders
-│   └── docs/                          # Starlight docs + translated locales
+│   └── blog/  products/  insights/   # en/ and fr/ subfolders
 ├── copy/                   # en.ts / fr.ts: every UI and page string, typed
 ├── data_files/             # constants.ts (SITE/OG), navigation.ts, faqs/features/pricing JSON
 ├── images/                 # Imported and optimized by Astro
@@ -253,9 +244,9 @@ Path aliases (`@components/*`, `@content/*`, `@data/*`, `@images/*`, `@scripts/*
 
 ### Smooth scrolling (Lenis)
 
-[Lenis](https://lenis.dev/) is loaded from `src/assets/scripts/lenisSmoothScroll.js` in `MainLayout.astro` and in `src/components/ui/starlight/Head.astro`. Smooth scrolling can affect accessibility and performance on some devices, so test it with your audience.
+[Lenis](https://lenis.dev/) is loaded from `src/assets/scripts/lenisSmoothScroll.js` in `MainLayout.astro`. Smooth scrolling can affect accessibility and performance on some devices, so test it with your audience.
 
-To go back to native scrolling, delete this from both files:
+To go back to native scrolling, delete this from `MainLayout.astro`:
 
 ```astro
 <script>

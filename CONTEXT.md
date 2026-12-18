@@ -4,7 +4,7 @@ Names for the concepts this codebase is built around. Use these terms in code, d
 
 ## Marketing site
 
-The Astro pages under `src/pages/` (landing, contact, blog, products, insights) plus their French twins under `src/pages/fr/`. Distinct from the **Docs**, which are Starlight pages under `src/content/docs/` with their own locale handling.
+The Astro pages under `src/pages/` (landing, contact, blog, products, insights) plus their French twins under `src/pages/fr/`.
 
 ## Marketing Locale
 
